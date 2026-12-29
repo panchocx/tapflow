@@ -33,7 +33,7 @@ jobs:
   app:
     name: Test app IPA
     needs: check
-    runs-on: macos-26
+    runs-on: macos-26-intel
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v7
@@ -85,7 +85,7 @@ jobs:
   wda:
     name: WebDriverAgent runner IPA
     if: github.event_name == 'push' || inputs.wda
-    runs-on: macos-26
+    runs-on: macos-26-intel
     timeout-minutes: 40
     steps:
       - name: Get Appium's WebDriverAgent (latest release)
